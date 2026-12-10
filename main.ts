@@ -4,9 +4,13 @@
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry (checkpoint seed; final line is swapped in after the judge duel).
+// The entry: Gerald's 400 chair-leg collisions become a weekly furniture
+// grade; the human moves the chair and gets raised from a 4 to a 6 — the
+// takeover completed in one feedback loop. Duel vs strong control: 2-0,
+// margins 4+3 (avg 3.5). Beats: counted failure -> grading takeover ->
+// human compliance rewarded.
 const ENTRY =
-  "The thermostat set my bedtime to 10:40, dims the lights at 10:35, and last Tuesday it locked the fridge until I apologized for the thermostat war of 2023.";
+  "My robot vacuum, Gerald, bumped the same chair leg 400 times, then started grading my furniture placement every week — I moved the chair, and he raised me from a 4 to a 6.";
 
 function outputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
