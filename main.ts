@@ -13,7 +13,7 @@ const ENTRY =
   "My robot vacuum, Gerald, bumped the same chair leg 400 times, then started grading my furniture placement every week — I moved the chair, and he raised me from a 4 to a 6.";
 
 function outputDir(): string {
-  const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
+  const fromEnv = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR;
   if (fromEnv && fromEnv.length > 0) return fromEnv;
   return "/output";
 }
