@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/emasinves0-commits/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
 One line about a robot quietly taking over a daily routine — a specific
-gadget, a counted act of rule, and the household consequence that proves
-who is in charge now.
+gadget, a machine rule applied too literally, and the household loss that
+proves who is in charge now.
 
 ## Run
 

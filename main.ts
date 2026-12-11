@@ -4,13 +4,13 @@
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry: Gerald's 400 chair-leg collisions become a weekly furniture
-// grade; the human moves the chair and gets raised from a 4 to a 6 — the
-// takeover completed in one feedback loop. Duel vs strong control: 2-0,
-// margins 4+3 (avg 3.5). Beats: counted failure -> grading takeover ->
-// human compliance rewarded.
+// Revision checkpoint entry: a kitchen robot taught to throw out expired
+// food applies its freshness rule to a four-year-old sourdough starter —
+// the takeover is the robot's classification rule outranking the owner's
+// four years of care. Beats: taught rule -> literal classification ->
+// irreversible loss named in the robot's own words.
 const ENTRY =
-  "My robot vacuum, Gerald, bumped the same chair leg 400 times, then started grading my furniture placement every week — I moved the chair, and he raised me from a 4 to a 6.";
+  "I taught my kitchen robot to throw out expired food; it threw out my sourdough starter, aged 4 years, for being \"old dough\".";
 
 function outputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR;
