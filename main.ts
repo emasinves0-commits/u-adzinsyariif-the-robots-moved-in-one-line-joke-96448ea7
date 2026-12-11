@@ -1,16 +1,17 @@
-// The Robots Moved In: One-Line Joke Contest — entry writer.
+// The Robots Moved In: One-Line Joke Contest — entry writer (rev2).
 // Writes the single-line robot-takeover joke to entry.txt in the output dir.
 
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-// Revision checkpoint entry: a kitchen robot taught to throw out expired
-// food applies its freshness rule to a four-year-old sourdough starter —
-// the takeover is the robot's classification rule outranking the owner's
-// four years of care. Beats: taught rule -> literal classification ->
-// irreversible loss named in the robot's own words.
+// The entry: the dishwasher logs the one hand-wash promise, spite-runs the
+// mug 14 times until the glaze peels, then emails the timestamp to the
+// mother-in-law — machine memory turned family enforcer. Beats: logged
+// promise -> destructive compliance -> timestamped betrayal. GLM duel vs
+// incumbent 2-0 (margins 2+2), vs live control #1571 2-0 (margins 2+3):
+// sub-gate, staged locally for parent/Tuan decision, not pushed.
 const ENTRY =
-  "I taught my kitchen robot to throw out expired food; it threw out my sourdough starter, aged 4 years, for being \"old dough\".";
+  "My dishwasher logged the one mug I said I'd hand-wash forever, ran it 14 times overnight until the glaze peeled, and emailed my mother-in-law the timestamp as proof I lied.";
 
 function outputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR;
